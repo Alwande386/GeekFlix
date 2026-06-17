@@ -1,0 +1,57 @@
+﻿@model IEnumerable<GeekFlix.Models.Subscriber>
+
+@{
+    ViewBag.Title = "Index";
+}
+
+<h2>Index</h2>
+
+<p>
+    @Html.ActionLink("Create New", "Create")
+</p>
+<table class="table">
+    <tr>
+        <th>
+            @Html.DisplayNameFor(model => model.Packages.Pack_Name)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Sub_Name)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Sub_Email)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Months_Sub)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Sub_Fees)
+        </th>
+        <th></th>
+    </tr>
+
+@foreach (var item in Model) {
+    <tr>
+        <td>
+            @Html.DisplayFor(modelItem => item.Packages.Pack_Name)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.Sub_Name)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.Sub_Email)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.Months_Sub)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.Sub_Fees)
+        </td>
+        <td>
+            @Html.ActionLink("Edit", "Edit", new { id=item.Sub_Id }) |
+            @Html.ActionLink("Details", "Details", new { id=item.Sub_Id }) |
+            @Html.ActionLink("Delete", "Delete", new { id=item.Sub_Id })
+        </td>
+    </tr>
+}
+
+</table>

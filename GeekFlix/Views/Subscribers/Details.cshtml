@@ -1,0 +1,58 @@
+﻿@model GeekFlix.Models.Subscriber
+
+@{
+    ViewBag.Title = "Details";
+}
+
+<h2>Details</h2>
+
+<div>
+    <h4>Subscriber</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            @Html.DisplayNameFor(model => model.Packages.Pack_Name)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Packages.Pack_Name)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Sub_Name)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Sub_Name)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Sub_Email)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Sub_Email)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Months_Sub)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Months_Sub)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Sub_Fees)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Sub_Fees)
+        </dd>
+
+    </dl>
+</div>
+<p>
+    @Html.ActionLink("Edit", "Edit", new { id = Model.Sub_Id }) |
+    @Html.ActionLink("Back to List", "Index")
+</p>
